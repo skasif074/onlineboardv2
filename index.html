@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Clipboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <div class="container">
+    <h2 class="title">🌐 Online Clipboard</h2>
+
+    <!-- Main Text Area -->
+    <textarea id="clipboard" placeholder="Write something or fetched text will appear here..."></textarea>
+
+    <!-- File Upload / Save Text Buttons -->
+    <div class="btn-group">
+      <button onclick="saveText()">💾 Save Text</button>
+      <input type="file" id="fileInput">
+      <button onclick="uploadFile()">📤 Upload File</button>
+    </div>
+
+    <!-- Retrieve Section -->
+    <div class="retrieve-section">
+      <input type="text" id="codeInput" placeholder="Enter 4-digit code">
+      <button onclick="getData()">🔎 Retrieve</button>
+    </div>
+
+    <!-- Result / Timer -->
+    <div id="result"></div>
+    <div id="timer"></div>
+  </div>
+
+<script src="script.js" defer></script>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 70 },
+    size: { value: 3 },
+    color: { value: "#00ffcc" },
+    line_linked: { enable: true, color: "#0088ff" },
+    move: { enable: true, speed: 2 }
+  }
+});
+</script>
+</body>
+</html>
